@@ -26,7 +26,7 @@ Aplikasi web sistem reservasi dan manajemen proyek kreatif untuk **Mixed by Salm
 ### Portal Admin
 - **Login Admin (`admin_login.php`, `admin_logout.php`)**: Autentikasi terpisah menggunakan verifikasi hash password (`password_verify`).
 - **Dashboard Proyek (`admin.php`)**: Menampilkan KPI ringkasan proyek dan daftar reservasi dari PostgreSQL *view* `vw_ringkasan_proyek`.
-- **Detail & Audit Status Proyek (`detail_reservasi.php`)**: Melihat informasi lengkap klien (termasuk detail skala usaha), item layanan & *brief*, riwayat nota pembayaran beserta pratinjau bukti transfer, serta memperbarui status proyek (`Draft`, `Pending`, `Approved`, `In Progress`, `Completed`, `Cancelled`) yang otomatis tercatat ke `LOG_STATUS_RESERVASI`.
+- **Detail & Audit Status Proyek (`detail_reservasi.php`)**: Melihat informasi lengkap klien (termasuk detail skala usaha), item layanan & *brief*, riwayat nota pembayaran beserta pratinjau bukti transfer, menghapus reservasi, serta memperbarui status proyek (`Draft`, `Pending`, `Approved`, `In Progress`, `Completed`, `Cancelled`) yang otomatis tercatat ke `LOG_STATUS_RESERVASI`.
 
 ---
 
